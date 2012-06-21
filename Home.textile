@@ -1,1 +1,3 @@
-Welcome to the openslide wiki!
+Welcome to the OpenSlide wiki!
+
+* [[Contributing to OpenSlide|ContributingPatches]]
