@@ -1,3 +1,4 @@
 Welcome to the OpenSlide wiki!
 
 * [[Contributing to OpenSlide|ContributingPatches]]
+* [[Building with Visual Studio|BuildingWithVisualStudio]]
