@@ -27,7 +27,8 @@ Successful compilation will create *libjpeg.lib*
 h3. Compilation of OpenJPEG
 # Start CMake GUI
 # Select the folder where the source code was checked out
-# Enter a directory where CMake should create the appropriate visual studio solution and project files
+# Enter a directory where CMake should create the appropriate visual studio solution and project files:
+[[cmake-openjpeg.png]]
 # Click configure
 # Select Visual Studio 10 Win64 and "Use default native compilers"
 # Make sure you have the options "Grouped" & "Advanced" checked
@@ -40,16 +41,20 @@ h3. Compilation of OpenJPEG
 h3. Compilation of OpenSlide
 # Start CMake GUI
 # Select the directory which contains OpenSlide source code
-# Enter a directory where CMake should create the appropriate visual studio solution and project files
+# Enter a directory where CMake should create the appropriate visual studio solution and project files:
+[[cmake-openslide.png]]
 # Click configure
 # Select Visual Studio 10 Win64 and "Use default native compilers"
-# Enter one by one the required paths to include directories and lib files as shown in the following image:
+# Enter one by one the required paths to include directories and lib files as shown:
+[[cmake-paths.png]]
 # Select from the top menu Options->Suppress dev Warnings
 # Click generate
 # Copy from @[OpenJPEG-source-directory]\VS\thirdparty\libtiff@ the following files: tiff_config.h, tiffconf.h to @[OpenJPEG-source-directory]\thirdparty\libtiff@
 # Copy from @[OpenJPEG-source-directory]\VS\@ the following file: opj_config.h to @[OpenJPEG-source-directory]\libopenjpeg@
 # Go to the directory where CMake was set to put the binaries and open the solution with Visual Studio. 
-# In order for the produced dll to contain undecorated export function names, open the file openslide-features.h and change line 29 from:
+# In order for the produced dll to contain undecorated export function names, open the file openslide-features.h:
+[[openslide-features.png]]
+and change line 29 from:
 @#    define OPENSLIDE_PUBLIC() __declspec(dllexport)@
 to 
 @#    define OPENSLIDE_PUBLIC() extern "C"__declspec(dllexport)@
