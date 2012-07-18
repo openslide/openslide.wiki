@@ -1,5 +1,9 @@
 Welcome to the OpenSlide wiki!
 
+h3. Using OpenSlide
+* [[Using OpenSlide with the VIPS image-processing system|OpenSlideAndVIPS]]
+
+h3. Developing OpenSlide
 * [[Contributing to OpenSlide|ContributingPatches]]
 * [[Adding support for a new slide format|AddingASlideFormat]]
 * [[Building with Visual Studio|BuildingWithVisualStudio]]
