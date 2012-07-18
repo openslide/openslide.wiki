@@ -9,25 +9,37 @@ Exporting slide data with vips
 
 libvips includes a command-line program, `vips`, that can be used to export data from a whole-slide image to another format.
 
+### Basics
+
 To convert level 0 of a slide to an LZW-compressed tiled TIFF:
 
      vips openslideload CMU-1.mrxs slide.tiff[tile,compression=lzw]
 
-To convert level 3 instead:
+You cannot write a JPEG-compressed tiled TIFF this way, because the TIFF writer gets confused by the alpha channel returned by OpenSlide.  You can work around this by using `im_extract_bands`, which uses the older `vips7` syntax:
+
+    vips im_extract_bands CMU-1.mrxs slide.tiff:jpeg,tile 0 3
+
+### Large TIFFs
+
+If the output TIFF will be larger than 4 GB, libvips must be linked against libtiff >= 4, and BigTIFF support must be explicitly enabled in the TIFF writer:
+
+     vips openslideload CMU-1.mrxs slide.tiff[tile,compression=lzw,bigtiff]
+
+### Alternate levels
+
+To convert level 3 instead of level 0:
 
      vips openslideload --level 3 CMU-1.mrxs slide.tiff[tile,compression=lzw]
 
-or, equivalently:
+This is equivalent to:
 
      vips tiffsave CMU-1.mrxs[level=3] slide.tiff --tile --compression=lzw
+
+### Associated images
 
 To save the "label" associated image as a PNG:
 
      vips openslideload --associated label CMU-1.mrxs label.png
-
-You cannot write a JPEG-compressed tiled TIFF with the above syntax, because the TIFF writer gets confused by the alpha channel returned by OpenSlide.  You can work around this by using `im_extract_bands`, which uses the older `vips7` syntax:
-
-    vips im_extract_bands CMU-1.mrxs slide.tiff:jpeg,tile 0 3
 
 
 Viewing a slide with nip2
