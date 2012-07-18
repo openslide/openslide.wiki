@@ -2,6 +2,7 @@ Welcome to the OpenSlide wiki!
 
 h3. Using OpenSlide
 * [[Using OpenSlide with the VIPS image-processing system|OpenSlideAndVIPS]]
+* [[Creating pyramidal TIFF images|CreatingPyramidalTIFFs]]
 
 h3. Developing OpenSlide
 * [[Contributing to OpenSlide|ContributingPatches]]
