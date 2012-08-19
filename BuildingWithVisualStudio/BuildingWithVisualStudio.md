@@ -1,0 +1,1 @@
+OpenSlide can no longer be built with Visual Studio.  You can [download precompiled binaries](http://openslide.org/Download#windows_binaries) or [compile OpenSlide yourself](https://github.com/openslide/openslide-winbuild) using [MinGW-w64](http://mingw-w64.sourceforge.net/).
