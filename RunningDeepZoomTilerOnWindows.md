@@ -31,11 +31,11 @@ Now the script will create a folder "test_files" and will put the zoom-level dir
 
 The script also has a couple of options tha tyou can enter before entering the file name. The options are:
 
---overlap=x for the overlapping pixels
---format=(jpeg or png) for the format
---jobs
---output for the output directory
---viewer=store_true --> if a viewer should be included
---size=x --> size of the tiles.
+- `--overlap=x` for the overlapping pixels
+- `--format=(jpeg or png)` for the format
+- `--jobs=x` --> number of CPU cores in your system
+- `--output=x` to specify the output directory
+- `--viewer` --> if a viewer should be included
+- `--size=x` --> size of the tiles.
 
 That's it...
