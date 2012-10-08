@@ -9,3 +9,4 @@ Welcome to the OpenSlide wiki!
 * [[Contributing to OpenSlide|ContributingPatches]]
 * [[Adding support for a new slide format|AddingASlideFormat]]
 * [[Building with Visual Studio|BuildingWithVisualStudio]]
+* [[OpenSlide release process|HowToRelease]]
