@@ -1,8 +1,8 @@
 ## OpenSlide
-1. Run test builds and `make distcheck` on Linux and Windows
+1. Run test builds on Linux and Windows and `make distcheck`
 1. Update `CHANGELOG.txt`, version in `configure.ac` and libtool `-version-info` in `Makefile.am`
 1. Create and push signed tag
-1. `git clean -dxf && autoreconf -i && make distcheck`
+1. `git clean -dxf && autoreconf -i && ./configure && make distcheck`
 1. Upload tarballs
 1. Update website: `versions.markdown`, `news.markdown`, `api`
 1. Update openslide-winbuild
@@ -15,7 +15,7 @@
 1. Run test build and `make distcheck`
 1. Update `CHANGELOG.txt` and version in `configure.ac`
 1. Create and push signed tag
-1. `git clean -dxf && autoreconf -i && make distcheck`
+1. `git clean -dxf && autoreconf -i && ./configure && make distcheck`
 1. Upload tarballs
 1. Update website: `versions.markdown`, `news.markdown`
 1. Update openslide-winbuild
