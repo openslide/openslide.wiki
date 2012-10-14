@@ -32,7 +32,8 @@
 
 ## openslide-winbuild
 1. Update software versions
-1. `git clean -dxf && ./build.sh sdist && ./build.sh -m32 bdist && ./build.sh -m64 bdist`
+1. `./build.sh clean && rm -rf override && git clean -dxf`
+1. `./build.sh sdist && ./build.sh -j4 -m32 bdist && ./build.sh -j4 -m64 bdist`
 1. Test binaries with Wine
 1. Create and push signed tag
 1. Upload tarballs
