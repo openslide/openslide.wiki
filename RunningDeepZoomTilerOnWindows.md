@@ -5,11 +5,11 @@ The "deepzoom_tile.py" script (in the openslide-python-0.4.0 file under /example
 To get the python scripts working on Windows 32 BIT, you need:
 - openslide-python-0.4.0
 - Python 2.7 (NOT 3.1!)
-- openslide-win32-20120908 (or 64-bit)
+- openslide-win32 (or -win64)
 - Python PIL for Python 2.7
 
 First, you install Python (it has a good Windows installer and will create a directory C:\Python26. Configure your windows path-variable (under control panel >> system...) that it contains C:\Python27 (just add it with a ";" before it after the last entry), 
-so you can run "pyhton" on the DOS-prompt from everywhere.
+so you can run "python" on the DOS-prompt from everywhere.
 Then extract the openslide-python-0.4.0 archive. Extract the openslide-win32 archive and put all dll into your C:\windows\system32.
 
 Now start your DOS-shell (cmd.exe, can be started by clicking on "Start >> enter "cmd" in the text field).
