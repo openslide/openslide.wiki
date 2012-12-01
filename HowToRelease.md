@@ -6,7 +6,7 @@
 1. Upload tarballs
 1. Update openslide-winbuild
 1. Update website: `versions.markdown`, `news.markdown`, `api`
-1. Install new release; update demo site: `./_synctiles.py generate -o tiles openslide-testdata && ./_synctiles.py sync tiles`
+1. Install new release; update demo site: `./_synctiles.py generate -o ~/tiles ~/openslide-testdata && ./_synctiles.py sync ~/tiles`
 1. Send mail to -announce and -users
 1. Update Fedora package
 1. Update MacPorts package
