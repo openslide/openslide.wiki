@@ -5,7 +5,7 @@
 1. `git clean -dxf && autoreconf -i && ./configure && make distcheck`
 1. Upload tarballs
 1. Update openslide-winbuild
-1. Update website: `versions.markdown`, `news.markdown`, `api`
+1. Update website: `index.markdown`, `download/index.markdown`, `_includes/news.markdown`
 1. Install new release; update demo site: `./_synctiles.py generate -o ~/tiles ~/openslide-testdata && ./_synctiles.py sync ~/tiles`
 1. Send mail to -announce and -users
 1. Update Fedora package
@@ -18,7 +18,7 @@
 1. `git clean -dxf && autoreconf -i && ./configure && make distcheck`
 1. Upload tarballs
 1. Update openslide-winbuild
-1. Update website: `versions.markdown`, `news.markdown`
+1. Update website: `download/index.markdown`, `_includes/news.markdown`
 1. Send mail to -announce and -users
 
 ## OpenSlide Python
@@ -27,7 +27,7 @@
 1. `git clean -dxf && python setup.py sdist`
 1. Recompress tarball with `xz`
 1. Upload tarballs
-1. Update website: `versions.markdown`, `news.markdown`
+1. Update website: `download/index.markdown`, `_includes/news.markdown`
 1. Send mail to -announce and -users
 
 ## openslide-winbuild
@@ -37,5 +37,5 @@
 1. Test binaries with Wine
 1. Create and push signed tag
 1. Upload tarballs
-1. Update website: `versions.markdown`, maybe `news.markdown`
+1. Update website: `download/index.markdown`, maybe `_includes/news.markdown`
 1. Possibly send mail to -announce and -users
