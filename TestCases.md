@@ -38,6 +38,8 @@ This should only be necessary when adding new slide formats or variants.
 
 Select the smallest appropriate slide file from openslide-testdata, add it to `test/cases/slides.yaml`, and rerun `./driver initialize`.
 
+Each slide should have a successful test case that declares `properties: {openslide.quickhash-1: <value>}`.  This will detect inadvertent changes to the quickhash definition.
+
 Creating new test cases
 -----------------------
 
