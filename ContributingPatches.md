@@ -1,3 +1,5 @@
+**If you are not an experienced contributor to open-source software, please read [this introduction](http://people.redhat.com/~rjones/how-to-supply-code-to-open-source-projects/).**
+
 Writing your patch
 ------------------
 
