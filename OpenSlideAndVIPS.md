@@ -15,7 +15,11 @@ To convert level 0 of a slide to an LZW-compressed tiled TIFF:
 
      vips openslideload CMU-1.mrxs slide.tiff[tile,compression=lzw]
 
-You cannot write a JPEG-compressed tiled TIFF this way, because the TIFF writer gets confused by the alpha channel returned by OpenSlide.  You can work around this by using `im_extract_bands`, which uses the older `vips7` syntax:
+You cannot write a JPEG-compressed tiled TIFF this way, because the TIFF writer gets confused by the alpha channel returned by OpenSlide.  On VIPS 7.30 and above, you can work around this by using `extract_band`:
+
+    vips extract_band CMU-1.mrxs slide.tiff[tile,compression=jpeg] 0 --n 3
+
+VIPS 7.28 uses different syntax:
 
     vips im_extract_bands CMU-1.mrxs slide.tiff:jpeg,tile 0 3
 
