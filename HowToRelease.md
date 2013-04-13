@@ -5,7 +5,7 @@
 1. `git clean -dxf && autoreconf -i && ./configure && make distcheck`
 1. Upload tarballs using `download/_upload.py`
 1. Update openslide-winbuild
-1. Update website: `index.markdown`, `download/index.markdown`, `_includes/news.markdown`
+1. Update website: `index.markdown`, `download/index.markdown`, `_includes/news.markdown`, `api/`
 1. Install new release; update demo site: `./_synctiles.py generate -o ~/tiles ~/openslide-testdata && ./_synctiles.py sync ~/tiles`
 1. Send mail to -announce and -users
 1. Update Fedora package
