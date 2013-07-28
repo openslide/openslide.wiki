@@ -3,7 +3,7 @@
 1. Update `CHANGELOG.txt`, version in `configure.ac` and libtool `-version-info` in `Makefile.am`
 1. Create and push signed tag
 1. `git clean -dxf && autoreconf -i && ./configure && make distcheck`
-1. Attach release notes to GitHub release and upload tarballs
+1. Attach release notes to [GitHub release](https://github.com/openslide/openslide/releases) and upload tarballs
 1. Update openslide-winbuild
 1. Update website: `index.markdown`, `download/index.markdown`, `_includes/news.markdown`, `api/`
 1. Install new release; update demo site: `./_synctiles.py generate -o ~/tiles ~/openslide-testdata && ./_synctiles.py sync ~/tiles`
@@ -16,7 +16,7 @@
 1. Update `CHANGELOG.txt` and version in `configure.ac`
 1. Create and push signed tag
 1. `git clean -dxf && autoreconf -i && ./configure && make distcheck`
-1. Attach release notes to GitHub release and upload tarballs
+1. Attach release notes to [GitHub release](https://github.com/openslide/openslide-java/releases), set pre-release flag, and upload tarballs
 1. Update openslide-winbuild
 1. Update website: `download/index.markdown`, `_includes/news.markdown`
 1. Send mail to -announce and -users
@@ -26,7 +26,7 @@
 1. Create and push signed tag
 1. `git clean -dxf && python setup.py sdist`
 1. Recompress tarball with `xz`
-1. Attach release notes to GitHub release and upload tarballs
+1. Attach release notes to [GitHub release](https://github.com/openslide/openslide-python/releases), set pre-release flag, and upload tarballs
 1. Update website: `download/index.markdown`, `_includes/news.markdown`
 1. Send mail to -announce and -users
 
@@ -36,6 +36,6 @@
 1. `./build.sh sdist && ./build.sh -j4 -m32 bdist && ./build.sh -j4 -m64 bdist`
 1. Test binaries with Wine
 1. Create and push signed tag
-1. Attach OpenSlide and OpenSlide Java versions to GitHub release; upload tarballs
+1. Attach OpenSlide and OpenSlide Java versions to [GitHub release](https://github.com/openslide/openslide-winbuild/releases); upload tarballs
 1. Update website: `download/index.markdown`, maybe `_includes/news.markdown`
 1. Possibly send mail to -announce and -users
