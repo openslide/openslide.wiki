@@ -3,4 +3,5 @@ We do not have public test data for the formats listed below.  If you are able t
 * Hamamatsu VMU
 * MIRAX fluorescence
 * MIRAX with `CURRENT_SLIDE_VERSION = 1.8`
+* MIRAX scans (not exports) in PNG or BMP format
 * Formats not supported by OpenSlide, except for Hamamatsu NDPI
