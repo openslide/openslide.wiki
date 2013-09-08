@@ -7,6 +7,7 @@ Welcome to the OpenSlide wiki!
 * [[Running deepzoom_tile.py on Windows|RunningDeepZoomTilerOnWindows]]
 
 ### Developing OpenSlide
+* [[Debug options|DebugOptions]]
 * [[Contributing to OpenSlide|ContributingPatches]]
 * [[Adding support for a new slide format|AddingASlideFormat]]
 * [[Using the test suite|TestCases]]
