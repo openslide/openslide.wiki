@@ -74,9 +74,50 @@ Finally, commit files to Git:
 * `test/cases/name-of-test-case/*.xdelta`
 * `test/cases/name-of-test-case/*.whiteout`
 
+### Annotated `config.yaml`
+```yaml
+# The openslide-testdata file containing the slide, and the relative path
+# within that file (if a Zip).  These are set by "./driver create" and you
+# shouldn't need to change them.
+base: Hamamatsu-vms/CMU-1.zip
+slide: CMU-1-40x - 2010-01-12 13.24.05.vms
+
+# true if openslide_open() and any openslide_read_region() calls should
+# succeed, false otherwise.
+success: false
+
+# If success is false, a regex for the expected openslide_get_error()
+# string.  Should be anchored when possible.  May need to be quoted.
+error: ^Tile size not consistent$
+
+# Optional list of debug options to include in the OPENSLIDE_DEBUG
+# environment variable.
+debug:
+  - jpeg-markers
+
+# Optional list of regions to read.  Arguments are in
+# openslide_read_region() order: [x, y, level, w, h].
+regions:
+  - [0, 0, 1, 100, 100]
+  - [1000, 1000, 2, 1, 1]
+
+# Optional map of property values to check against the properties returned
+# by OpenSlide.
+properties:
+  openslide.vendor: hamamatsu
+
+# Generate test case files programmatically at unpack time.  Useful when
+# test cases can be deterministically produced by a program but their deltas
+# are too large to check in.  Of course this introduces a dependency on the
+# specified program.  Use with caution, and only as a last resort.
+generate:
+  ? "CMU-1-40x - 2010-01-12 13.24.05(1,1).jpg"
+  : "jpegtran -restart 256B -outfile %(out)s %(in)s"
+```
+
 ### Tips
 
-* **Before checking in new tests, make sure the committed files are small.**  Once a large file is added to the repository, it cannot be removed!  If xdelta is producing large diffs, you may need to generate the test case programmatically.  See `hamamatsu-vms-jpeg-restart-none` for an example.
+* **Before checking in new tests, make sure the committed files are small.**  Once a large file is added to the repository, it cannot be removed!  If xdelta is producing large diffs, you may need to generate the test case programmatically via the `generate` config option.
 * Try to follow the existing naming convention for tests.
 * Try to use an anchored regular expression in `error`.  If you must use a vague regex, add a comment explaining why.
 * If your `error` regex has metacharacters in it, you may need to wrap it in single or double quotes.
