@@ -1,6 +1,7 @@
 Welcome to the OpenSlide wiki!
 
 ### Using OpenSlide
+* [[Using OpenSlide on Windows|OpenSlideOnWindows]]
 * [[Using OpenSlide with the VIPS image-processing system|OpenSlideAndVIPS]]
 * [[Creating pyramidal TIFF images|CreatingPyramidalTIFFs]]
 * [[Running deepzoom_server.py on Apache|RunningDeepZoomServerOnApache]]
