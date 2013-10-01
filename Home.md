@@ -12,6 +12,5 @@ Welcome to the OpenSlide wiki!
 * [[Contributing to OpenSlide|ContributingPatches]]
 * [[Adding support for a new slide format|AddingASlideFormat]]
 * [[Using the test suite|TestCases]]
-* [[Building with Visual Studio|BuildingWithVisualStudio]]
 * [[Test data we would like to have|DesiredTestData]]
 * [[OpenSlide release process|HowToRelease]]
