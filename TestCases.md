@@ -62,6 +62,8 @@ Edit the test metadata:
 
 If the slide should open successfully, change `success` to `true`.  Otherwise, set `error` to a regular expression matching the error string that should be returned by `openslide_get_error()` after `openslide_open()` returns.
 
+If `openslide_detect_vendor()` should return a different result than for the original slide (e.g., if OpenSlide falls back to `generic-tiff`), change `vendor` to the new string or `null` for NULL.
+
 Pack the test:
 
     cd ../..
@@ -89,6 +91,10 @@ success: false
 # If success is false, a regex for the expected openslide_get_error()
 # string.  Should be anchored when possible.  May need to be quoted.
 error: ^Tile size not consistent$
+
+# The string that should be returned by openslide_detect_vendor(),
+# or null.
+vendor: hamamatsu
 
 # Optional list of debug options to include in the OPENSLIDE_DEBUG
 # environment variable.
