@@ -30,6 +30,9 @@ To generate a test coverage report:
 
     ./driver coverage out.txt
 
+To report `openslide_open()` times for primary test cases:
+
+    ./driver time
 
 Adding new slides
 -----------------
@@ -38,7 +41,7 @@ This should only be necessary when adding new slide formats or variants.
 
 Select the smallest appropriate slide file from openslide-testdata, add it to `test/cases/slides.yaml`, and rerun `./driver initialize`.
 
-Each slide should have a successful test case that declares `properties: {openslide.quickhash-1: <value>}`.  This will detect inadvertent changes to the quickhash definition.
+Each slide should have a successful test case that declares `properties: {openslide.quickhash-1: <value>}`.  This will detect inadvertent changes to the quickhash definition.  That test case should also declare `primary: true`, denoting that it is the "vanilla" test case for the slide.
 
 Creating new test cases
 -----------------------
@@ -95,6 +98,11 @@ error: ^Tile size not consistent$
 # The string that should be returned by openslide_detect_vendor(),
 # or null.
 vendor: hamamatsu
+
+# True if this is the "vanilla" (unmodified) test case for this slide.
+# If true, extended tests will be run during "./driver valgrind", and
+# the case will be evaluated during "./driver time".  Defaults to false.
+primary: false
 
 # Optional list of debug options to include in the OPENSLIDE_DEBUG
 # environment variable.
