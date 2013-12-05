@@ -1,17 +1,7 @@
 Setting up your system
 ----------------------
 
-You will need a Linux system, PyYAML, xdelta3, jpegtran (from libjpeg), and a Git checkout of OpenSlide.  You may also want Valgrind and gcov.  If you have a solid-state disk, you will probably want to use it.
-
-Download the test data:  *(Caution: 20+ GB)*
-
-    rsync -aP rsync://openslide.cs.cmu.edu/openslide-testdata/ openslide-testdata
-
-Unpack the test data:
-
-     cd openslide/test
-     ./driver initialize ../../openslide-testdata
-
+You will need a Linux system, PyYAML, python-requests, xdelta3, jpegtran (from libjpeg), and a Git checkout of OpenSlide.  You may also want Valgrind and gcov.  If you have a solid-state disk, you will probably want to use it.
 
 Running test cases
 ------------------
@@ -39,7 +29,7 @@ Adding new slides
 
 This should only be necessary when adding new slide formats or variants.
 
-Select the smallest appropriate slide file from openslide-testdata, add it to `test/cases/slides.yaml`, and rerun `./driver initialize`.
+Select the smallest appropriate slide file from openslide-testdata and add it to `test/cases/slides.yaml`.
 
 Each slide should have a successful test case that declares `properties: {openslide.quickhash-1: <value>}`.  This will detect inadvertent changes to the quickhash definition.  That test case should also declare `primary: true`, denoting that it is the "vanilla" test case for the slide.
 
