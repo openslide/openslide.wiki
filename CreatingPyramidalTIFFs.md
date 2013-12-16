@@ -11,3 +11,5 @@ There are multiple tools that will create a pyramidal tiled TIFF.
     vips tiffsave input.tiff output.tiff --compression=jpeg --Q=90 --tile --tile-width=256 --tile-height=256 --pyramid
 
 Pay attention that some VIPS version do not work quite well with JPEG, so instead you could use 'deflate', see for instance: http://bugs.debian.org/714984#48
+
+    vips tiffsave input.tiff output.tiff --compression=deflate --tile --tile-width=256 --tile-height=256 --pyramid
