@@ -90,8 +90,8 @@ error: ^Tile size not consistent$
 vendor: hamamatsu
 
 # True if this is the "vanilla" (unmodified) test case for this slide.
-# If true, extended tests will be run during "./driver valgrind", and
-# the case will be evaluated during "./driver time".  Defaults to false.
+# If true, extended tests will be run, and the case will be evaluated
+# during "./driver time".  Defaults to false.
 primary: false
 
 # Optional list of debug options to include in the OPENSLIDE_DEBUG
