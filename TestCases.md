@@ -29,9 +29,17 @@ Adding new slides
 
 This should only be necessary when adding new slide formats or variants.
 
-Select the smallest appropriate slide file from openslide-testdata and add it, and its SHA-256 hash, to `test/cases/slides.yaml`.
+Select the smallest appropriate slide file from openslide-testdata and add it, and its SHA-256 hash, to `test/cases/slides.yaml`.  Then create a successful test case including these declarations:
 
-Each slide should have a successful test case that declares `properties: {openslide.quickhash-1: <value>}`.  This will detect inadvertent changes to the quickhash definition.  That test case should also declare `primary: true`, denoting that it is the "vanilla" test case for the slide.
+```yaml
+# This is the "vanilla" test case for the slide
+primary: true
+# Check properties
+properties:
+  openslide.vendor: <vendor>
+  # Detect inadvertent changes to the quickhash definition
+  openslide.quickhash-1: <value>
+```
 
 Creating new test cases
 -----------------------
