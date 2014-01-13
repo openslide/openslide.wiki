@@ -12,7 +12,7 @@ To install the `deepzoom_server.py` example server as a WSGI application in Apac
 2. Add the following to your Apache configuration, in `/etc/apache2/sites-available/` or wherever your site configuration is located.  If you have an existing `VirtualHost` configuration, you can copy the 3 WSGI lines into your existing `VirtualHost` section.
 
         <VirtualHost *>
-            WSGIDaemonProcess application threads=5 python-path=</path/to/deepzoom_server.py> user=<specify> group=<specify>
+            WSGIDaemonProcess application threads=5 python-path=</path/to/directory/containing/deepzoom_server.py> user=<specify> group=<specify>
             WSGIProcessGroup application
             WSGIScriptAlias / </path/to/deepzoom.wsgi>
         </VirtualHost>
