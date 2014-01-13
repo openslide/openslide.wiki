@@ -5,4 +5,7 @@ We do not have public test data for the formats listed below.  If you are able t
 * Leica with multiple main image pyramids
 * Leica with multiple main image pyramids scanned with different objectives
 * MIRAX with `CURRENT_SLIDE_VERSION = 1.8`
+* Sakura
+* Ventana with multiple scan regions
+* Ventana with multiple focal planes
 * Formats not supported by OpenSlide
