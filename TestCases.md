@@ -1,7 +1,7 @@
 Setting up your system
 ----------------------
 
-You will need a Linux system, PyYAML, python-requests, xdelta3, jpegtran (from libjpeg), and a Git checkout of OpenSlide.  You may also want Valgrind and gcov.  If you have a solid-state disk, you will probably want to use it.
+You will need a Linux system, PyYAML, python-requests, xdelta3, jpegtran (from libjpeg), a Git checkout of OpenSlide, and > 120 GB of disk space.  You may also want Valgrind and gcov.  If you have a solid-state disk, you will probably want to use it.
 
 Running test cases
 ------------------
