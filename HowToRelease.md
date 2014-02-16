@@ -24,7 +24,7 @@
 ## OpenSlide Python
 1. Update `CHANGELOG.txt` and version in `openslide/_version.py`
 1. Create and push signed tag
-1. `git clean -dxf && python setup.py sdist`
+1. `git clean -dxf && python setup.py register sdist upload`
 1. Recompress tarball with `xz`
 1. Attach release notes to [GitHub release](https://github.com/openslide/openslide-python/releases), set pre-release flag, and upload tarballs
 1. Update website: `download/index.markdown`, `_includes/news.markdown`
