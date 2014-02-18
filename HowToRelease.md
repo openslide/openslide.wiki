@@ -29,6 +29,7 @@
 1. Attach release notes to [GitHub release](https://github.com/openslide/openslide-python/releases), set pre-release flag, and upload tarballs
 1. Update website: `download/index.markdown`, `_includes/news.markdown`
 1. Send mail to -announce and -users
+1. Update Fedora package
 
 ## openslide-winbuild
 1. Update software versions
