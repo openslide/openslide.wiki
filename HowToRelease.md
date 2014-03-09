@@ -26,7 +26,7 @@
 1. Create and push signed tag
 1. `git clean -dxf && python setup.py register sdist upload`
 1. Recompress tarball with `xz`
-1. Attach release notes to [GitHub release](https://github.com/openslide/openslide-python/releases), set pre-release flag, and upload tarballs
+1. Attach release notes to [GitHub release](https://github.com/openslide/openslide-python/releases) and upload tarballs
 1. `python setup.py build_sphinx` and copy `build/sphinx/html/` to website `api/python/`
 1. Update website: `download/index.markdown`, `_includes/news.markdown`
 1. Send mail to -announce and -users
