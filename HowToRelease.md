@@ -31,6 +31,7 @@
 1. Update website: `download/index.markdown`, `_includes/news.markdown`
 1. Send mail to -announce and -users
 1. Update Fedora package
+1. Update MacPorts package
 
 ## openslide-winbuild
 1. Update software versions
