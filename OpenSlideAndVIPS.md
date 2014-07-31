@@ -45,6 +45,12 @@ To save the "label" associated image as a PNG:
 
      vips openslideload --associated label CMU-1.mrxs label.png
 
+### Slide bounds
+
+By default, VIPS &ge; 7.40.5 outputs only the region of the slide that contains pixel data.  This is generally more convenient for "sparse" slide formats such as MIRAX, but it also causes a coordinate shift relative to the original slide file.  To output the entire slide, including areas with no pixel data, use the `whole_slide` option:
+
+     vips dzsave CMU-1.mrxs[whole_slide] pyramid
+
 
 Viewing a slide with nip2
 -------------------------
