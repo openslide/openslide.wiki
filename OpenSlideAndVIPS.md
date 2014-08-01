@@ -47,10 +47,11 @@ To save the "label" associated image as a PNG:
 
 ### Slide bounds
 
-By default, VIPS &ge; 7.40.5 outputs only the region of the slide that contains pixel data.  This is generally more convenient for "sparse" slide formats such as MIRAX, but it also causes a coordinate shift relative to the original slide file.  To output the entire slide, including areas with no pixel data, use the `whole_slide` option:
+VIPS &ge; 7.40.5 supports an `autocrop` option to output only the region of the slide that contains pixel data:
 
-     vips dzsave CMU-1.mrxs[whole_slide] pyramid
+     vips dzsave CMU-1.mrxs[autocrop] pyramid
 
+This is generally more convenient for "sparse" slide formats such as MIRAX, but it also causes a coordinate shift relative to the original slide file.
 
 Viewing a slide with nip2
 -------------------------
