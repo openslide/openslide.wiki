@@ -45,6 +45,8 @@ To save the "label" associated image as a PNG:
 
     vips openslideload --associated label CMU-1.mrxs label.png
 
+Note that VIPS before 7.40.5 will swap the red and blue channels.  (On big-endian systems, the color channels and alpha are rotated right by one position.)
+
 ### Slide bounds
 
 VIPS &ge; 7.40.5 supports an `autocrop` option to output only the region of the slide that contains pixel data:
