@@ -1,6 +1,6 @@
 We do not have public test data for the formats listed below.  If you are able to provide freely-redistributable test data in any of these formats, please contact the [openslide-users mailing list](http://lists.andrew.cmu.edu/mailman/listinfo/openslide-users/) for instructions.
 
-* Hamamatsu NDPI files larger than 4 GB
+* Hamamatsu NDPI files larger than 4 GB and files with individual levels larger than 4 GB
 * Hamamatsu VMS and NDPI with multiple focal planes
 * Hamamatsu VMU
 * Leica with multiple main image pyramids
