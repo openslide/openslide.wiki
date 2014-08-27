@@ -3,10 +3,13 @@ We do not have public test data for the formats listed below.  If you are able t
 * Hamamatsu NDPI files larger than 4 GB and files with individual levels larger than 4 GB
 * Hamamatsu VMS and NDPI with multiple focal planes
 * Hamamatsu VMU
-* Leica with multiple main image pyramids
-* Leica with multiple main image pyramids scanned with different objectives
+* Leica SCN with multiple main image pyramids
+* Leica SCN with multiple main image pyramids scanned with different objectives
 * MIRAX with `CURRENT_SLIDE_VERSION = 1.8`
-* Sakura
-* Ventana with multiple scan regions
-* Ventana with multiple focal planes
+* Philips iSyntax
+* Philips TIFF
+* Sakura SVSLIDE
+* Ventana BIF with multiple scan regions
+* Ventana BIF with multiple focal planes
+* Ventana JP2
 * Formats not supported by OpenSlide
