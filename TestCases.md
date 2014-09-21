@@ -1,7 +1,7 @@
 Setting up your system
 ----------------------
 
-The software packages required by the test suite are listed in the [README](https://github.com/openslide/openslide/blob/master/README.txt).
+The software packages required by the test suite are listed in the [README](https://raw.githubusercontent.com/openslide/openslide/master/README.txt).
 
 Running test cases
 ------------------
