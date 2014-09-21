@@ -1,0 +1,43 @@
+The OpenSlide [Buildbot](http://buildbot.net/) [instance](http://buildbot.openslide.org/) performs nightly builds and test suite runs.
+
+## Setting up a buildslave
+
+1. Install all build and test suite [dependencies](https://raw.githubusercontent.com/openslide/openslide/master/README.txt).
+
+1. Install `stunnel` and configure it:
+
+        setuid = stunnel
+        setgid = stunnel
+        pid = /var/lib/stunnel/stunnel.pid
+
+        [openslide_buildbot]
+        client = yes
+        CAfile = /etc/stunnel/ca.crt
+        cert = /etc/stunnel/stunnel.crt
+        key = /etc/stunnel/stunnel.key
+        verify = 2
+        options = NO_SSLv2
+        accept  = localhost:1999
+        connect = buildbot.openslide.org:2000
+
+1. `pip install buildbot-slave`
+
+1. Create a `buildbot` user account.  As the `buildbot` user:
+
+        buildslave create-slave buildslave localhost:1999 <buildslave-name> <buildslave-password>
+
+1. Edit `~buildslave/buildslave/info/*`
+
+1. Add a crontab for `buildslave`:
+
+        PATH=/usr/local/bin:/usr/bin:/bin
+
+        @reboot buildslave start ~/buildslave
+
+### Additional setup for EC2 instances
+
+1. Install Boto &ge; 2.5.0 and Requests &ge; 1.0
+
+1. Ensure the VM will resize its root filesystem on boot.  On Linux, `cloud-init` will do this.
+
+1. Bundle an AMI using `openslide-automation/scripts/create-amis.py`.
