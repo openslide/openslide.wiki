@@ -1,7 +1,7 @@
 Setting up your system
 ----------------------
 
-You will need a Linux system, PyYAML, python-requests, xdelta3, jpegtran (from libjpeg), a Git checkout of OpenSlide, and > 120 GB of disk space.  You may also want Valgrind and gcov.  If you have a solid-state disk, you will probably want to use it.
+The software packages required by the test suite are listed in the [README](https://github.com/openslide/openslide/blob/master/README.txt).
 
 Running test cases
 ------------------
