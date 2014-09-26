@@ -12,4 +12,5 @@ We do not have public test data for the formats listed below.  If you are able t
 * Ventana BIF with multiple scan regions
 * Ventana BIF with multiple focal planes
 * Ventana JP2
+* Ventana TIFF
 * Formats not supported by OpenSlide
