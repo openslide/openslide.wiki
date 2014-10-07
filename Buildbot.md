@@ -2,7 +2,7 @@ The OpenSlide [Buildbot](http://buildbot.net/) [instance](http://buildbot.opensl
 
 ## Setting up a buildslave
 
-1. Install all build and test suite [dependencies](https://raw.githubusercontent.com/openslide/openslide/master/README.txt).
+1. Install [build and test suite dependencies](https://raw.githubusercontent.com/openslide/openslide/master/README.txt), Git, and DejaVu Sans.
 
 1. Install `stunnel` and configure it:
 
