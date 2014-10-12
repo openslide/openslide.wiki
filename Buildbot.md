@@ -17,14 +17,14 @@ The OpenSlide [Buildbot](http://buildbot.net/) [instance](http://buildbot.opensl
         key = /etc/stunnel/stunnel.key
         verify = 2
         options = NO_SSLv2
-        accept  = localhost:1999
+        accept  = 127.0.0.1:1999
         connect = buildbot.openslide.org:2000
 
 1. `pip install buildbot-slave`
 
 1. Create a `buildbot` user account.  As the `buildbot` user:
 
-        buildslave create-slave buildslave localhost:1999 <buildslave-name> <buildslave-password>
+        buildslave create-slave buildslave 127.0.0.1:1999 <buildslave-name> <buildslave-password>
 
 1. Edit `~buildslave/buildslave/info/*`
 
