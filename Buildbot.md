@@ -18,6 +18,8 @@ The OpenSlide [Buildbot](http://buildbot.net/) [instance](http://buildbot.opensl
         verify = 2
         options = NO_SSLv2
         options = NO_SSLv3
+        ; Only with stunnel < 4.37
+        sslVersion = TLSv1
         accept  = 127.0.0.1:1999
         connect = buildbot.openslide.org:2000
 
