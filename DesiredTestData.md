@@ -6,6 +6,7 @@ We do not have public test data for the formats listed below.  If you are able t
 * Leica SCN with multiple main image pyramids
 * Leica SCN with multiple main image pyramids scanned with different objectives
 * MIRAX with `CURRENT_SLIDE_VERSION = 1.8`
+* MIRAX with multiple focal planes
 * Philips iSyntax
 * Philips TIFF
 * Sakura SVSLIDE
