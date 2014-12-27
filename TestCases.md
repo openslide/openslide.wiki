@@ -46,7 +46,7 @@ Creating new test cases
 
 First, choose a slide and create a skeleton test case for it:
 
-    ./driver create name-of-test-case Mirax/CMU-1.zip
+    ./driver create Mirax/CMU-1.zip name-of-test-case
     cd cases/name-of-test-case
 
 Edit the slide file(s):
