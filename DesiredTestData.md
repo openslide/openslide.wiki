@@ -2,6 +2,7 @@ We do not have public test data for the formats listed below.  If you are able t
 
 * Hamamatsu NDPI files larger than 4 GB and files with individual levels larger than 4 GB
 * Hamamatsu VMS and NDPI with multiple focal planes
+* Hamamatsu VMS and NDPI fluorescence
 * Hamamatsu VMU
 * Leica SCN with `http://www.leica-microsystems.com/scn/2010/03/10` XML namespace
 * Leica SCN with multiple focal planes
