@@ -44,3 +44,19 @@ The OpenSlide [Buildbot](http://buildbot.net/) [instance](http://buildbot.opensl
 1. Ensure the VM will resize its root filesystem on boot.  On Linux, `cloud-init` will do this.
 
 1. Bundle an AMI using `openslide-automation/scripts/create-amis.py`.
+
+### Notes for Windows EC2 instances
+
+- The Buildbot user needs `SeCreateSymbolicLinkPrivilege`.  Because of access token filtering, this implies that the user must not be an administrator.
+
+- Use `cygrunsrv` to install services for `stunnel` and `buildbot`:
+    ```
+cygrunsrv -I stunnel -p /usr/bin/stunnel -a /home/stunnel/stunnel/stunnel.conf -u stunnel
+
+cygrunsrv -I buildbot -p /usr/bin/buildslave \
+        -a "start --nodaemon /home/buildbot/buildslave/" -u buildbot -y stunnel \
+        -e PATH=/usr/local/bin:/usr/bin:/bin:/cygdrive/c/Windows/system32:/cygdrive/c/Windows
+```
+  `-e PATH=` prevents `cygrunsrv` from adding `/bin` to the beginning of the search path, which breaks CMake.
+
+- Before creating a new AMI, ensure that `Ec2DynamicBootVolumeSize` is set to `Enabled` in `C:\Program Files\Amazon\Ec2ConfigService\Settings\config.xml`.
