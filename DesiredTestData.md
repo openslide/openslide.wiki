@@ -10,7 +10,7 @@ We do not have public test data for the formats listed below.  If you are able t
 * MIRAX with multiple focal planes
 * Omnyx
 * Philips iSyntax
-* Philips TIFF
+* Philips TIFF (with and without multiple regions of interest)
 * Sakura SVSLIDE
 * Ventana BIF with multiple scan regions
 * Ventana BIF with multiple focal planes
