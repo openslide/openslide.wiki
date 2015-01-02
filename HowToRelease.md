@@ -1,5 +1,5 @@
 ## OpenSlide
-1. Run test builds on Linux and Windows and `make distcheck`
+1. Check [Buildbot](https://buildbot.openslide.org/waterfall) for build and test failures.  Check all mosaics.
 1. Update `CHANGELOG.txt`, version in `configure.ac` and libtool `-version-info` in `Makefile.am`
 1. Create and push signed tag
 1. `git clean -dxf && autoreconf -i && ./configure && make distcheck`
@@ -34,13 +34,11 @@
 1. Update MacPorts package
 
 ## openslide-winbuild
-1. Update software versions
-1. `./build.sh clean && rm -rf override && git clean -dxf`
-1. `./build.sh -p$(date +%Y%m%d) sdist`
-1. `./build.sh -p$(date +%Y%m%d) -j4 -m32 bdist`
-1. `./build.sh -p$(date +%Y%m%d) -j4 -m64 bdist`
+1. Update software versions and push
+1. [Start a winbuild-release build](https://buildbot.openslide.org/builders/winbuild-release) and wait for it to finish
+1. Download release artifacts from the `zip` links on the build's status page
 1. Test binaries with Wine
 1. Create and push signed tag
-1. Attach OpenSlide and OpenSlide Java versions to [GitHub release](https://github.com/openslide/openslide-winbuild/releases); upload tarballs
+1. Attach OpenSlide and OpenSlide Java versions to [GitHub release](https://github.com/openslide/openslide-winbuild/releases); upload release artifacts
 1. Update website: `_data/releases.yaml`, maybe `_includes/news.markdown`
 1. Possibly send mail to -announce and -users
