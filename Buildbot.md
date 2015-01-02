@@ -1,4 +1,4 @@
-The OpenSlide [Buildbot](http://buildbot.net/) [instance](http://buildbot.openslide.org/) performs nightly builds and test suite runs.
+The OpenSlide [Buildbot](http://buildbot.net/) [instance](https://buildbot.openslide.org/) performs nightly builds and test suite runs.
 
 ## Setting up a buildslave
 
