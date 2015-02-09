@@ -2,15 +2,15 @@ OpenSlide's C API produces ARGB pixel data formatted with [premultiplied alpha](
 
 - Some whole-slide image formats omit portions of an image in which the scanner software detected no interesting pixels.  When these regions are read through OpenSlide, the library returns transparent pixels.  (This commonly occurs with the main images of Leica and MIRAX slides.  It currently cannot occur with associated images, but that may change in the future.)  Due to premultiplication, these transparent pixels have an an ARGB value of `(0, 0, 0, 0)`.  Chopping off the alpha channel will produce black pixels, rather than the white pixels which are often desired.  (Some formats can request to be composited onto a background color other than white; this is exposed via the `openslide.background-color` property.)
 
-- In downsampled levels, the borders between present and absent regions of a slide often have a partially-transparent, single-pixel-wide boundary.  If the alpha channel is dropped, this will render as a visible dark line at the edge of some slide regions.
+- In downsampled levels, the boundaries between present and absent regions of a slide often have a partially-transparent, single-pixel-wide border.  If the alpha channel is dropped, this will render as a visible dark line at the edge of some slide regions.
 
-To properly convert the premultiplied ARGB returned by OpenSlide to opaque RGB, each color channel must be multiplied by 255 and divided by the alpha value.  This is slow, but an optimization is possible: almost all pixels have alpha values of 0 or 255, and these values can be special-cased to avoid the multiplication and division.
+To properly convert the premultiplied ARGB data to opaque RGB, each color channel must be multiplied by 255 and divided by the alpha value.  This adds overhead, but an optimization is possible: almost all pixels have alpha values of 0 or 255, and these values can be special-cased to avoid the multiplication and division.
 
-Developers of higher-level language bindings to OpenSlide should check whether their language's image abstraction supports premultiplied alpha.  If so, the pixel data from OpenSlide should be loaded into a language-native image object with a minimum of processing.  If not, the image data *must* be unpremultiplied before it is loaded into the native image.  Binding developers should verify, via profiling, that their implementation of unpremultiplication is efficient, since it can otherwise be the source of significant overhead.
+Developers of higher-level language bindings should check whether their language's image abstraction supports premultiplied alpha.  If so, pixel data from OpenSlide should be loaded into a language-native image object with premultiplication left intact.  If not, the pixel data must be unpremultiplied using the procedure described above.  Binding developers should verify, via profiling, that their unpremultiplication code is efficient, since it can otherwise be the source of significant overhead.
 
 ## Example: Converting OpenSlide ARGB output to RGBX
 
-The desired output is an array of `uint8_t` with 4 samples per pixel in R-G-B-X order, where the last sample is a dummy (ignored) alpha value.  OpenSlide emits samples as `uint32_t`, so on little-endian systems the output will need to be byte-swapped relative to the input.  For efficiency in the common case, we treat the output as an array of `uint32_t`.
+In this example, the desired output is an array of `uint8_t` with 4 samples per pixel in R-G-B-X order, where the last sample is a dummy (ignored) alpha value.  OpenSlide emits samples as `uint32_t`, so on little-endian systems the output will need to be byte-swapped relative to the input.  For efficiency in the common case, we treat the output as an array of `uint32_t`.
 
 ```C
 #include <glib.h>
