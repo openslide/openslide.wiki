@@ -1,7 +1,7 @@
 Welcome to the OpenSlide wiki!
 
 ### Using OpenSlide
-* [[Handling premultiplied ARGB data emitted by OpenSlide|PremultipliedARGB]]
+* [[Using premultiplied ARGB data from OpenSlide|PremultipliedARGB]]
 * [[Using OpenSlide on Windows|OpenSlideOnWindows]]
 * [[Using OpenSlide with the VIPS image-processing system|OpenSlideAndVIPS]]
 * [[Creating pyramidal TIFF images|CreatingPyramidalTIFFs]]
