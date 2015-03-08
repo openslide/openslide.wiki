@@ -6,7 +6,7 @@
 1. Attach release notes to [GitHub release](https://github.com/openslide/openslide/releases) and upload tarballs
 1. Update openslide-winbuild
 1. Update website: `_data/releases.yaml`, `_includes/news.markdown`, `api/`
-1. Install new release; update demo site: `./_synctiles.py generate -o ~/tiles ~/openslide-testdata && ./_synctiles.py sync ~/tiles`
+1. [Start a build of the demo site](https://buildbot.openslide.org/builders/retile)
 1. Send mail to -announce and -users
 1. Update Fedora package
 1. Update MacPorts package
