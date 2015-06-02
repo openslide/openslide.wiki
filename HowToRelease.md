@@ -24,7 +24,7 @@
 ## OpenSlide Python
 1. Update `CHANGELOG.txt` and version in `openslide/_version.py`
 1. Create and push signed tag
-1. Launch AppVeyor build
+1. [Launch AppVeyor build](https://ci.appveyor.com/project/OpenSlide/openslide-python)
 1. `git clean -dxf && mkdir dist`
 1. Download wheels from each build job into `dist` directory
 1. `python setup.py register sdist`
