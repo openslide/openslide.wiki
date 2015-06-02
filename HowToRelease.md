@@ -24,9 +24,13 @@
 ## OpenSlide Python
 1. Update `CHANGELOG.txt` and version in `openslide/_version.py`
 1. Create and push signed tag
-1. `git clean -dxf && python setup.py register sdist upload`
+1. Launch AppVeyor build
+1. `git clean -dxf && mkdir dist`
+1. Download wheels from each build job into `dist` directory
+1. `python setup.py register sdist`
+1. `twine upload dist/*`
 1. Recompress tarball with `xz`
-1. Attach release notes to [GitHub release](https://github.com/openslide/openslide-python/releases) and upload tarballs
+1. Attach release notes to [GitHub release](https://github.com/openslide/openslide-python/releases); upload tarballs and wheels
 1. `python setup.py build_sphinx` and copy `build/sphinx/html/` to website `api/python/`
 1. Update website: `_data/releases.yaml`, `_includes/news.markdown`
 1. Send mail to -announce and -users
