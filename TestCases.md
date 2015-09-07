@@ -131,6 +131,11 @@ properties:
 generate:
   ? "CMU-1-40x - 2010-01-12 13.24.05(1,1).jpg"
   : "jpegtran -restart 256B -outfile %(out)s %(in)s"
+
+# Rename or move test case files during unpack.
+rename:
+  ? "CMU-1-40x - 2010-01-12 13.24.05(1,1).jpg"
+  : "subdir/CMU-1-40x - 2010-01-12 13.24.05(1,1).jpg"
 ```
 
 ### Tips
