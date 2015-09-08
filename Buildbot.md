@@ -2,6 +2,8 @@ The OpenSlide [Buildbot](http://buildbot.net/) [instance](https://buildbot.opens
 
 ## Setting up a buildslave
 
+1. Ensure the system is using a UTF-8 locale.
+
 1. Install [build and test suite dependencies](https://raw.githubusercontent.com/openslide/openslide/master/README.txt), Git, a C compiler, Make, Autoconf, Automake, Libtool, pkg-config, and DejaVu Sans.
 
 1. Install `stunnel` and configure it:
