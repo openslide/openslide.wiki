@@ -9,6 +9,7 @@ We do not have public test data for the formats listed below.  If you are able t
 * MIRAX with `CURRENT_SLIDE_VERSION = 1.8`
 * MIRAX with multiple focal planes
 * Omnyx
+* PreciPoint VMIC
 * Philips iSyntax
 * Philips TIFF (TIFF, BigTIFF, single and multiple regions of interest, sparse)
 * Sakura SVSLIDE
