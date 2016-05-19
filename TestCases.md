@@ -24,6 +24,10 @@ To report `openslide_open()` times for primary test cases:
 
     ./driver time
 
+### Expected failures
+
+On some platforms, certain test cases may fail due to problems in other libraries.  To prevent those cases from cluttering the test report, you can set the `OPENSLIDE_TEST_XFAIL` and/or `OPENSLIDE_VALGRIND_XFAIL` environment variables to a comma-separated list of cases which are expected to fail during `run` or `valgrind`, respectively.
+
 Adding new slides
 -----------------
 
