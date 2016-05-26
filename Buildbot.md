@@ -51,6 +51,8 @@ The OpenSlide [Buildbot](http://buildbot.net/) [instance](https://buildbot.opens
 
 ### Notes for Windows EC2 instances
 
+- Install `unzip`.
+
 - The Buildbot user needs `SeCreateSymbolicLinkPrivilege`.  Because of access token filtering, this implies that the user must not be an administrator.
 
 - Use `cygrunsrv` to install services for `stunnel` and `buildbot`:
