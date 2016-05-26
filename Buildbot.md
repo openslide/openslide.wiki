@@ -6,6 +6,8 @@ The OpenSlide [Buildbot](http://buildbot.net/) [instance](https://buildbot.opens
 
 1. Install [build and test suite dependencies](https://raw.githubusercontent.com/openslide/openslide/master/README.txt), Git, a C compiler, Make, Autoconf, Automake, Libtool, pkg-config, and DejaVu Sans.
 
+1. For each Python major version (2 or 3) which is supported by OpenSlide Python: install Python, Python development headers, setuptools, and Pillow or PIL.
+
 1. Install `stunnel` and configure it:
 
         setuid = stunnel
