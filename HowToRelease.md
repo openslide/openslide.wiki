@@ -39,6 +39,7 @@
 
 ## openslide-winbuild
 1. Update software versions and push
+1. If releasing updated Windows binaries for an *existing* OpenSlide release, start [wintest](https://buildbot.openslide.org/waterfall?tag=wintest) builds against the corresponding OpenSlide tag and wait for them to finish
 1. [Start a winbuild-release build](https://buildbot.openslide.org/builders/winbuild-release) and wait for it to finish
 1. Download release artifacts from the `zip` links on the build's status page
 1. Test binaries with Wine
