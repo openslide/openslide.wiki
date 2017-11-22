@@ -47,3 +47,14 @@
 1. Attach OpenSlide and OpenSlide Java versions to [GitHub release](https://github.com/openslide/openslide-winbuild/releases); upload release artifacts
 1. Update website: `_data/releases.yaml`, maybe `_includes/news.markdown`
 1. Possibly send mail to -announce and -users
+
+## After a Python major release
+1. [Add two new build matrix groups](https://ci.appveyor.com/project/OpenSlide/openslide-python/settings/environment) to AppVeyor job with appropriate PYTHON variables
+1. [Select the original OpenSlide Python release build](https://ci.appveyor.com/project/OpenSlide/openslide-python/history) in AppVeyor, then click "Rebuild Commit"
+1. In OpenSlide Python checkout, `git checkout v<version> && git clean -dxf && mkdir dist`
+1. Download wheels _from new build jobs only_ into `dist` directory
+1. `twine upload dist/*`
+1. Upload new wheels to [GitHub release](https://github.com/openslide/openslide-python/releases)
+1. [Download new AppVeyor YAML](https://ci.appveyor.com/project/OpenSlide/openslide-python/settings/yaml) and commit it to `openslide-automation/appveyor/openslide-python.yml`
+1. Update MacPorts package
+1. Update website: Python 3 versions in `download/index.markdown`
