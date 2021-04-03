@@ -3,7 +3,7 @@
 Writing your patch
 ------------------
 
-See [CONTRIBUTING.txt](https://github.com/openslide/openslide/blob/master/CONTRIBUTING.txt) for style advice.  It's also a good idea to discuss your changes on the [mailing list](http://lists.andrew.cmu.edu/mailman/listinfo/openslide-users/).
+See [CONTRIBUTING.txt](https://github.com/openslide/openslide/blob/main/CONTRIBUTING.txt) for style advice.  It's also a good idea to discuss your changes on the [mailing list](http://lists.andrew.cmu.edu/mailman/listinfo/openslide-users/).
 
 Submitting your patch -- the short version
 ------------------------------------------
