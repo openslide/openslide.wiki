@@ -69,7 +69,7 @@ If the slide should open successfully, change `success` to `true`.  Otherwise, s
 
 If `openslide_detect_vendor()` should return a different result than for the original slide (e.g., if OpenSlide falls back to `generic-tiff`), change `vendor` to the new string or `null` for NULL.
 
-If the test should only be run if particular OpenSlide dependencies are available, set `requires` to a list of feature flags.  Currently-defined feature flags are `libtiff-3`, `libtiff-4`, `openjpeg-1`, and `openjpeg-2`.
+If the test should only be run if particular OpenSlide dependencies are available, set `requires` to a list of feature flags.  Currently there are no defined feature flags.
 
 Pack the test:
 
@@ -110,7 +110,7 @@ primary: false
 
 # Optional list of features required by this test.  If a specified
 # feature is not available, the test will be skipped.
-requires: [libtiff-4, openjpeg-1]
+requires: [some-library]
 
 # Optional list of debug options to include in the OPENSLIDE_DEBUG
 # environment variable.
