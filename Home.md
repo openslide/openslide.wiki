@@ -15,4 +15,3 @@ Welcome to the OpenSlide wiki!
 * [[Using the test suite|TestCases]]
 * [[Test data we would like to have|DesiredTestData]]
 * [[OpenSlide release process|HowToRelease]]
-* [[Buildbot]]
