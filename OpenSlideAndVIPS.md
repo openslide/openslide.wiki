@@ -1,8 +1,8 @@
 [VIPS][1] is an image processing system that can work with large images without loading the entire image into RAM.  It includes a library, [libvips][2], and a graphical interface, [nip2][3].  As of libvips 7.28.3 and nip2 7.28.2, VIPS supports reading whole-slide images with OpenSlide.
 
-[1]:http://www.vips.ecs.soton.ac.uk/
-[2]:https://github.com/jcupitt/libvips
-[3]:https://github.com/jcupitt/nip2
+[1]: https://www.libvips.org/
+[2]: https://github.com/libvips/libvips
+[3]: https://github.com/libvips/nip2
 
 Exporting slide data with vips
 ------------------------------
