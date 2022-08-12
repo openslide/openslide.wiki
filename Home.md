@@ -8,3 +8,7 @@ Welcome to the OpenSlide wiki!
 
 ### Developing OpenSlide
 * [[Test data we would like to have|DesiredTestData]]
+
+### Helpful Resources
+* [[Anonymize Images with Proprietary Formats|Resources]]
+
