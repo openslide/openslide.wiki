@@ -11,7 +11,7 @@ We do not have public test data for the formats listed below.  If you are able t
 * Omnyx
 * PreciPoint VMIC
 * Philips iSyntax
-* Philips TIFF (TIFF, BigTIFF, single and multiple regions of interest, sparse)
+* Philips TIFF (classic TIFF)
 * Sakura SVSLIDE
 * Ventana BIF with multiple scan regions
 * Ventana BIF with multiple focal planes
